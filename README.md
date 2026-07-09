@@ -25,7 +25,9 @@
 
 Я инженер информационной безопасности и интегратор СЗИ с сильным уклоном в **программирование**, **сетевые технологии** и **низкоуровневую разработку**.
 
-На GitHub делаю акцент на проектах, где видно практическую работу с **C/C++**, сокетами, сетевым обменом, туннелированием, DNS-логикой, Assembly и bare-metal разработкой.
+Мой сильный профессиональный фундамент — **сетевой инжиниринг**: проектирование и сопровождение сетей, TCP/IP, маршрутизация, VLAN, DNS, VPN, сегментация, сетевые политики и разбор сетевого трафика.
+
+На GitHub делаю акцент на проектах, где видно практическую работу с **C/C++**, сокетами, сетевым обменом, туннелированием, DNS-логикой, Assembly и embedded/bare-metal разработкой.
 
 В профессиональной работе занимаюсь внедрением и сопровождением средств защиты информации, сетевой инфраструктурой, анализом инцидентов и автоматизацией развёртывания ПО.
 
@@ -33,41 +35,68 @@
 
 ## Технический фокус
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/Network_Engineering-strongest_core-1db96b?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TCP%2FIP_%7C_DNS_%7C_VPN_%7C_Routing-deep_practice-0d904f?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/C%2FC%2B%2B-network_%26_system_tools-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Embedded-C%2FC%2B%2B_%7C_Assembly_%7C_MCU-525252?style=for-the-badge"/>
+
+</div>
+
+### Инженерная схема
+
+<p align="center">
+  <img src="./assets/engineering-flow.svg" alt="Engineering focus map: network engineering, C/C++, security engineering, SZI integration, embedded and automation" width="100%"/>
+</p>
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart LR
-    A["C / C++"] --> B["Network programming"]
-    B --> C["Sockets / TCP/IP / DNS"]
-    C --> D["Security engineering"]
-    D --> E["SZI integration"]
+    NE["Network Engineer<br/>TCP/IP · Routing · VLAN · NAT · VPN"] --> NC["Network Core<br/>DNS · sockets · packet logic"]
+    NC --> TA["Traffic Analysis<br/>telemetry · anomalies"]
+    TA --> SE["Security Engineering<br/>segmentation · policies"]
+    SE --> SZI["SZI Integration<br/>NGFW · WAF · NAD · endpoint security"]
 
-    F["Assembly"] --> G["Bare-metal"]
-    G --> H["ATmega328"]
-    H --> I["Cooperative multitasking"]
+    CPP["C / C++"] --> NP["Network Programming<br/>proxy · tunnels · DNS logic"]
+    NP --> NC
+    NP --> SE
 
-    J["Linux / Bash"] --> K["Automation"]
-    K --> E
+    ASM["Assembly"] --> BM["Bare-metal"]
+    BM --> AVR["ATmega328<br/>ASM project"]
+    AVR --> MT["Cooperative multitasking"]
+
+    MCU["Microcontrollers"] --> EMB["Embedded C/C++"]
+    EMB --> BM
+
+    LINUX["Linux / Bash"] --> AUTO["Automation<br/>deployments · scripts · operations"]
+    AUTO --> SZI
 ```
+
+</details>
 
 <table>
   <tr>
     <td width="50%">
-      <h3>Разработка</h3>
+      <h3>Сетевой инжиниринг</h3>
       <ul>
-        <li>C / C++ для сетевых и системных задач</li>
-        <li>Сокеты, TCP/IP, DNS, VPN/tunnel logic</li>
-        <li>Assembly и bare-metal разработка</li>
-        <li>ATmega328 и работа близко к железу</li>
-        <li>Bash и автоматизация инфраструктурных задач</li>
+        <li><b>Сетевой инжиниринг — одна из моих самых сильных сторон.</b></li>
+        <li>Проектирование, настройка и сопровождение сетевой инфраструктуры.</li>
+        <li>TCP/IP, DNS, VPN, VLAN, NAT, routing и межсетевое взаимодействие.</li>
+        <li>Сегментация, сетевые политики, контроль связности и разбор сложных сетевых проблем.</li>
+        <li>Анализ трафика, поиск аномалий и расследование сетевых инцидентов.</li>
       </ul>
     </td>
     <td width="50%">
-      <h3>Информационная безопасность</h3>
+      <h3>Разработка и безопасность</h3>
       <ul>
-        <li>Внедрение и интеграция СЗИ</li>
-        <li>Сетевая безопасность и сегментация</li>
-        <li>NGFW / WAF / endpoint security</li>
-        <li>Анализ сетевых инцидентов и аномалий</li>
-        <li>Централизованное развёртывание и сопровождение</li>
+        <li>C / C++ для сетевых, системных и инфраструктурных задач.</li>
+        <li>Сокеты, сетевой обмен, DNS-логика и tunnel/VPN-подходы.</li>
+        <li>Assembly и bare-metal разработка как низкоуровневый фундамент.</li>
+        <li>Опыт с микроконтроллерами шире ATmega328: C/C++ для embedded-задач, а ATmega328 — отдельный ASM-проект.</li>
+        <li>Внедрение СЗИ, NGFW / WAF / endpoint security и автоматизация Bash.</li>
       </ul>
     </td>
   </tr>
@@ -145,7 +174,7 @@ flowchart LR
 | [`CaesarVPN`](https://github.com/KrutoiXatcker/CaesarVPN) | C++ | Учебная реализация туннелирования и базовой криптографической логики |
 | [`DNS_Bridge_Server`](https://github.com/KrutoiXatcker/DNS_Bridge_Server) / [`DNS_Bridge_Client`](https://github.com/KrutoiXatcker/DNS_Bridge_Client) | C++ | Клиент-серверная архитектура и эксперименты с DNS-каналом |
 | [`dos`](https://github.com/KrutoiXatcker/dos) | C++ | Лабораторный проект по моделированию сетевой нагрузки в контролируемой среде |
-| [`ATmega_328P_ASM`](https://github.com/KrutoiXatcker/ATmega_328P_ASM) | Assembly | Bare-metal разработка под ATmega328 и кооперативная многозадачность |
+| [`ATmega_328P_ASM`](https://github.com/KrutoiXatcker/ATmega_328P_ASM) | Assembly | Bare-metal разработка на Assembly под ATmega328; при этом общий опыт с микроконтроллерами шире и включает C/C++ |
 
 > Часть проектов носит лабораторный и исследовательский характер. Security-эксперименты предназначены для обучения, defensive research и проверки идей только в контролируемой среде.
 
@@ -153,41 +182,45 @@ flowchart LR
 
 ## Визуальная карта навыков
 
-```text
-C / C++                 █████████░  Network & system tools
-Assembly                ████████░░  Bare-metal / microcontrollers
-Linux / Bash            ████████░░  Automation and deployment
-TCP/IP / DNS / VPN      █████████░  Network engineering
-SZI integration         █████████░  Security products and infrastructure
-Incident analysis       ███████░░░  Network telemetry and anomalies
-```
+<table>
+  <tr>
+    <td width="32%"><b>TCP/IP / DNS / VPN / Routing</b><br><sub>Network engineering · core strength</sub></td>
+    <td width="68%"><img src="https://progress-bar.dev/95/?title=Network%20Engineering&width=520&color=1db96b" alt="Network Engineering 95%"/></td>
+  </tr>
+  <tr>
+    <td><b>C / C++</b><br><sub>Network tools · system utilities · embedded</sub></td>
+    <td><img src="https://progress-bar.dev/90/?title=C%20%2F%20C%2B%2B&width=520&color=00599C" alt="C/C++ 90%"/></td>
+  </tr>
+  <tr>
+    <td><b>SZI integration</b><br><sub>Security products · infrastructure</sub></td>
+    <td><img src="https://progress-bar.dev/90/?title=SZI%20Integration&width=520&color=0d904f" alt="SZI integration 90%"/></td>
+  </tr>
+  <tr>
+    <td><b>Linux / Bash</b><br><sub>Automation · deployment · operations</sub></td>
+    <td><img src="https://progress-bar.dev/85/?title=Linux%20%2F%20Bash&width=520&color=4EAA25" alt="Linux/Bash 85%"/></td>
+  </tr>
+  <tr>
+    <td><b>Microcontrollers</b><br><sub>C/C++ embedded experience · ATmega328 ASM project</sub></td>
+    <td><img src="https://progress-bar.dev/82/?title=Microcontrollers&width=520&color=525252" alt="Microcontrollers 82%"/></td>
+  </tr>
+  <tr>
+    <td><b>Assembly</b><br><sub>Bare-metal · low-level logic</sub></td>
+    <td><img src="https://progress-bar.dev/80/?title=Assembly&width=520&color=525252" alt="Assembly 80%"/></td>
+  </tr>
+  <tr>
+    <td><b>Incident analysis</b><br><sub>Network telemetry · anomalies</sub></td>
+    <td><img src="https://progress-bar.dev/75/?title=Incident%20Analysis&width=520&color=f5a623" alt="Incident analysis 75%"/></td>
+  </tr>
+</table>
 
-```mermaid
-mindmap
-  root((Security Engineer))
-    Programming
-      C
-      C++
-      Assembly
-      Bash
-    Networks
-      TCP/IP
-      DNS
-      VPN
-      Routing
-      VLAN
-    Security
-      NGFW
-      WAF
-      PT NAD
-      Endpoint Security
-    Infrastructure
-      Linux
-      Windows
-      Active Directory
-      Docker Compose
-      Kubernetes
-```
+<div align="center">
+
+<img src="https://img.shields.io/badge/Network_Engineer-TCP%2FIP_%7C_Routing_%7C_VLAN_%7C_VPN-1db96b?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Security_Engineer-NGFW_%7C_WAF_%7C_PT_NAD-0d904f?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/System_Programming-C_%7C_C%2B%2B_%7C_Linux-00599C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Embedded-C%2FC%2B%2B_%7C_Assembly_%7C_MCU-525252?style=for-the-badge"/>
+
+</div>
 
 ---
 
@@ -195,8 +228,8 @@ mindmap
 
 - Инженер информационной безопасности и интегратор СЗИ.
 - Практический опыт внедрения защитных решений в инфраструктуре заказчиков.
-- Сильная база в сетях, Linux/Windows, AD, Bash и автоматизации.
-- Отдельный фокус на C/C++, Assembly, сетевых утилитах и низкоуровневой разработке.
+- Сильная база в сетевом инжиниринге: TCP/IP, DNS, VPN, VLAN, routing, сегментация и анализ трафика.
+- Отдельный фокус на C/C++, Assembly, сетевых утилитах, embedded и низкоуровневой разработке.
 - Интерес к задачам, где пересекаются безопасность, инфраструктура и программирование.
 
 ---
