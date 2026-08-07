@@ -6,6 +6,7 @@
 
 ### Инженер информационной безопасности · Сетевой инженер · C/C++ · Assembly
 
+
 <p>
   <a href="http://94.241.175.171">
     <img src="https://img.shields.io/badge/WEB_RESUME-0d904f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web resume"/>
@@ -13,7 +14,11 @@
   <a href="https://github.com/KrutoiXatcker">
     <img src="https://img.shields.io/badge/GITHUB-KrutoiXatcker-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
+  <a href="https://krasnogorsk.hh.ru/resume/29f7505bff0dcd88120039ed1f704e514d6874?print=true">
+    <img src="https://img.shields.io/badge/HH.RU-RESUME-d6001c?style=for-the-badge" alt="HH.ru Resume"/>
+  </a>
 </p>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=0D904F&center=true&vCenter=true&width=950&lines=Network+engineering+as+a+core+skill;C%2FC%2B%2B+network+programming;Security+engineering+%26+SZI+integration;Linux+automation+%7C+Assembly+%7C+Embedded" alt="Typing SVG"/>
 
